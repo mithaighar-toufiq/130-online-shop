@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#130 Online Shop — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg width="60" height="60" viewBox="0 0 64 64"><path d="M10 22h44l-4 30H16z" fill="#f6c453"/><path d="M22 22c0-8 4-13 10-13s10 5 10 13" fill="none" stroke="#fff" stroke-width="4"/><circle cx="24" cy="36" r="3" fill="#7a2e1d"/><circle cx="40" cy="36" r="3" fill="#7a2e1d"/></svg>
+<div><span class="badge">#130 · Intermediate</span><h1>Online Shop</h1><div>Browse the catalogue, fill your cart, check out.</div></div>
+</header>
+<main>
+<p class="note"><b>Demo shop:</b> products and prices are sample data. Checkout creates a local order record only — no payment is taken and nothing is shipped.</p>
+<div class="filters">
+<input id="q" type="search" placeholder="Search products…" aria-label="Search products">
+<select id="cat"><option value="">All categories</option></select>
+<select id="sort"><option value="pop">Most popular</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name A–Z</option></select>
+</div>
+<div class="grid" id="grid"></div>
+<section class="panel"><h2>Your cart</h2><div id="cart"></div></section>
+<section class="panel"><h2>Checkout</h2>
+<form id="checkout" novalidate>
+<label>Full name <input id="cName"></label>
+<label>Email <input id="cEmail" type="email"></label>
+<label>Address <textarea id="cAddr" rows="2"></textarea></label>
+<label>Payment (demo) <select id="cPay"><option value="">Choose…</option><option>UPI (demo)</option><option>Card (demo)</option><option>Cash on Delivery</option></select></label>
+<div class="err" id="cErr"></div><div class="ok" id="cOk"></div>
+<button type="submit">Place order (demo)</button>
+</form></section>
+<section class="panel"><h2>Your orders</h2><div id="orders"></div></section>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
